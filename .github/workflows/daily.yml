@@ -36,8 +36,7 @@ jobs:
               md.append("- [%s](%s) (%spts/%scmt)" % (o["title"],o["url"],o.get("score","?"),o.get("comments","?")))
               t=o.get("text","")
               if t: md.append("  "+t[:200])
-          open("latest.md","w").write("
-          ".join(md))
+          open("latest.md","w").write(chr(10).join(md))
 
           PYEOF
       - name: Commit
