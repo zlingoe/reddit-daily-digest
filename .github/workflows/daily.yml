@@ -13,38 +13,40 @@ jobs:
       - name: Fetch reddit tops
         run: |
           python3 - <<'PYEOF'
-          import json,urllib.request,datetime,time
+          import json,urllib.request,datetime,time,re
           subs=["SEO","SaaS","SideProject","indiehackers","Entrepreneur"]
-          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
-          def get(u,timeout=40):
+          UA={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0 Safari/537.36"}
+          def get(u,timeout=45):
               return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=timeout).read()
-          def via_old_reddit(s):
-              d=json.loads(get(f"https://old.reddit.com/r/{s}/top.json?t=day&limit=15&raw_json=1"))
-              return [{"sub":s,"title":p["title"],"score":p["score"],"comments":p["num_comments"],"url":"https://www.reddit.com"+p["permalink"],"text":(p.get("selftext") or "")[:300]} for p in [c["data"] for c in d["data"]["children"]] if not p.get("stickied")]
+          def via_pullpush(s):
+              d=json.loads(get(f"https://api.pullpush.io/reddit/search/submission/?subreddit={s}&sort=desc&sort_type=score&size=15"))
+              rows=d.get("data") or []
+              return [{"sub":s,"title":p.get("title",""),"score":p.get("score",0),"comments":p.get("num_comments",0),"url":"https://www.reddit.com"+p.get("permalink",""),"text":(p.get("selftext") or "")[:300]} for p in rows]
           def via_arctic(s):
-              d=json.loads(get(f"https://arctic-shift.photon-reddit.com/api/posts/search?subreddit={s}&limit=15&sort=desc"))
+              d=json.loads(get(f"https://arctic-shift.photon-reddit.com/api/posts/search?subreddit={s}&limit=15"))
               rows=d.get("data") or []
               return [{"sub":s,"title":p.get("title",""),"score":p.get("score",0),"comments":p.get("num_comments",0),"url":"https://www.reddit.com"+p.get("permalink",""),"text":(p.get("selftext") or "")[:300]} for p in rows]
           def via_jina(s):
               t=get(f"https://r.jina.ai/https://www.reddit.com/r/{s}/top/?t=day").decode("utf8","replace")
-              items=[]
-              for line in t.split(chr(10)):
-                  line=line.strip()
-                  if line.startswith("- [") and "reddit.com/r/" in line:
-                      items.append({"sub":s,"title":line[3:line.find("]")],"score":0,"comments":0,"url":line[line.find("(")+1:line.rfind(")")],"text":""})
-              return items[:15]
+              seen=set(); items=[]
+              for m in re.finditer(r"\[([^\]]{5,200})\]\((https://www\.reddit\.com/r/[^)]+)\)", t):
+                  title,url=m.group(1),m.group(2)
+                  if url in seen or "/comments/" not in url: continue
+                  seen.add(url); items.append({"sub":s,"title":title,"score":0,"comments":0,"url":url,"text":""})
+                  if len(items)>=15: break
+              return items
           out=[]
           for s in subs:
               rows=None
-              for fn in (via_old_reddit, via_arctic, via_jina):
+              for fn in (via_pullpush, via_arctic, via_jina):
                   try:
                       rows=fn(s)
                       if rows: break
                   except Exception as e:
-                      print(s, fn.__name__, "fail:", str(e)[:100])
-                  time.sleep(6)
+                      print(s, fn.__name__, "fail:", str(e)[:120])
+                  time.sleep(4)
               out.extend(rows or [{"sub":s,"title":"FETCH_ERROR all channels","score":0,"comments":0,"url":"#","text":""}])
-              time.sleep(6)
+              time.sleep(4)
           day=datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
           json.dump(out,open("digest-"+day+".json","w"),ensure_ascii=False)
           md=["# Reddit Daily "+day,""]
