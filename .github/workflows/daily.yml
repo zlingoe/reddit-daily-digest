@@ -13,27 +13,35 @@ jobs:
       - name: Fetch reddit tops
         run: |
           python3 - <<'PYEOF'
-          import json,urllib.request,datetime
+          import json,urllib.request,datetime,re
+          import xml.etree.ElementTree as ET
           subs=["SEO","SaaS","SideProject","indiehackers","Entrepreneur"]
           out=[]
+          def fetch(s):
+              u=f"https://www.reddit.com/r/{s}/top/.rss?t=day&limit=15"
+              req=urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) Firefox/126.0"})
+              return urllib.request.urlopen(req,timeout=30).read()
           for s in subs:
-              u=f"https://www.reddit.com/r/{s}/top.json?t=day&limit=15&raw_json=1"
-              req=urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 digest-bot/1.0"})
               try:
-                  d=json.load(urllib.request.urlopen(req,timeout=30))
-                  for c in d["data"]["children"]:
-                      p=c["data"]
-                      out.append({"sub":s,"title":p["title"],"score":p["score"],"comments":p["num_comments"],"url":"https://www.reddit.com"+p["permalink"],"text":(p.get("selftext") or "")[:400]})
-              except Exception as e:
-                  out.append({"sub":s,"title":"FETCH_ERROR "+str(e)})
-          day=datetime.datetime.utcnow().strftime("%Y-%m-%d")
-          json.dump(out,open(f"digest-{day}.json","w"),ensure_ascii=False)
+                  raw=fetch(s)
+                  root=ET.fromstring(raw)
+                  ns={"a":"http://www.w3.org/2005/Atom"}
+                  for e in root.findall("a:entry",ns):
+                      title=e.find("a:title",ns).text
+                      link=e.find("a:link",ns).attrib["href"]
+                      content=e.find("a:content",ns).text or ""
+                      content=re.sub(r"<[^>]+>","",content)[:300]
+                      out.append({"sub":s,"title":title,"score":0,"comments":0,"url":link,"text":content})
+              except Exception as ex:
+                  out.append({"sub":s,"title":"FETCH_ERROR "+str(ex)})
+          day=datetime.datetime.now(datetime.UTC).strftime("%Y-%m-%d")
+          json.dump(out,open("digest-"+day+".json","w"),ensure_ascii=False)
           md=["# Reddit Daily "+day,""]
           cur=None
           for o in out:
               if o["sub"]!=cur:
                   cur=o["sub"]; md.append("## r/"+cur); md.append("")
-              md.append("- [%s](%s) (%spts/%scmt)" % (o["title"],o.get("url","#"),o.get("score","?"),o.get("comments","?")))
+              md.append("- [%s](%s)" % (o["title"],o.get("url","#")))
               t=o.get("text","")
               if t: md.append("  "+t[:200])
           open("latest.md","w").write(chr(10).join(md))
