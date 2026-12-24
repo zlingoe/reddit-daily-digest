@@ -1,0 +1,47 @@
+name: reddit-digest
+on:
+  schedule:
+    - cron: "45 20 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch reddit tops
+        run: |
+          python3 - <<'PYEOF'
+import json,urllib.request,datetime
+subs=["SEO","SaaS","SideProject","indiehackers","Entrepreneur"]
+out=[]
+for s in subs:
+    u=f"https://www.reddit.com/r/{s}/top.json?t=day&limit=15&raw_json=1"
+    req=urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0 digest-bot/1.0"})
+    try:
+        d=json.load(urllib.request.urlopen(req,timeout=30))
+        for c in d["data"]["children"]:
+            p=c["data"]
+            out.append({"sub":s,"title":p["title"],"score":p["score"],"comments":p["num_comments"],"url":"https://www.reddit.com"+p["permalink"],"text":(p.get("selftext") or "")[:400]})
+    except Exception as e:
+        out.append({"sub":s,"title":"FETCH_ERROR "+str(e)})
+day=datetime.datetime.utcnow().strftime("%Y-%m-%d")
+json.dump(out,open(f"digest-{day}.json","w"),ensure_ascii=False)
+md=[f"# Reddit Daily {day}",""]
+cur=None
+for o in out:
+    if o["sub"]!=cur: cur=o["sub"]; md.append(f"## r/{cur}"); md.append("")
+    md.append(f"- [{o['title']}]({o['url']}) ({o.get('score','?')}pts/{o.get('comments','?')}cmt)")
+    t=o.get("text","")
+    if t: md.append(f"  {t[:200]}")
+open("latest.md","w").write("
+".join(md))
+PYEOF
+      - name: Commit
+        run: |
+          git config user.name digest-bot
+          git config user.email bot@local
+          git add -A
+          git commit -m "digest $(date -u +%F)" || exit 0
+          git push
