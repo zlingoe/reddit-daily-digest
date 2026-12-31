@@ -1,70 +1,8 @@
-# Reddit Daily 2026-12-30
+# Reddit Daily 2026-12-31
 
 ## r/SEO
 
-- [What is your biggest question about backlinking?](https://www.reddit.com/r/SEO/comments/pemso8/what_is_your_biggest_question_about_backlinking/) (1220 pts/757 cmt)
-  Backlinking is my specialty. I would love to help answer some of your questions about getting backlinks. Plus, this also helps me see what people are struggling with. I want to create content that hel
-- [An Open Letter to the Google Executives Who Killed My Business](https://www.reddit.com/r/SEO/comments/1lor3jc/an_open_letter_to_the_google_executives_who/) (900 pts/311 cmt)
-  Let's talk about the disconnect between Google's PR and its reality.
-
-**Google's PR:** Flying me to the Creator Summit, giving me a hug, and making me feel like a valued partner.
-
-**Google's Reality:*
-- [SEO people who don't use a SE](https://www.reddit.com/r/SEO/comments/14lbm9i/seo_people_who_dont_use_a_se/) (678 pts/26 cmt)
-  I am amazed by the number on posts on r/SEO where the OP doesn't even use google to answer their own quesitons first.   
-
-
-Just saying you'll get much better answers and insights if you do your own re
-- [SEO basically died yesterday](https://www.reddit.com/r/SEO/comments/1tirmld/seo_basically_died_yesterday/) (625 pts/212 cmt)
-  [removed]
-- [SEO is easy. The EXACT process we use to scale our clients' SEO from 0 to 200k monthly traffic and beyond](https://www.reddit.com/r/SEO/comments/hqgden/seo_is_easy_the_exact_process_we_use_to_scale_our/) (569 pts/196 cmt)
-  Hey guys!
-
-There's a TON of content out there on SEO - guides, articles, courses, videos, scams, people yelling about it on online forums, etc etc..
-
-Most of it, however, is super impractical. If you 
-- [Link Building in 2023: Strategies That Have Worked Over The Last 6 Months](https://www.reddit.com/r/SEO/comments/12ihay2/link_building_in_2023_strategies_that_have_worked/) (500 pts/151 cmt)
-  I’ve spoken here a few times about the various tips and tricks you can use when actively building links for your business. Each post has garnered a myriad of positive questions, but a lot of them have
-- [I took a 10 hour SEO course. Here are my notes.](https://www.reddit.com/r/SEO/comments/kcjlcd/i_took_a_10_hour_seo_course_here_are_my_notes/) (468 pts/123 cmt)
-  These are my notes from a 10 hour SEO course I took. Hoping to add value to the community. If you learn something drop me an upvote! If you can add value please do in the comments! If you see somethin
-- [The USA is determined to kill net neutrality, which will undoubtedly effect our industry negatively, US-based or not.](https://www.reddit.com/r/SEO/comments/7eq55t/the_usa_is_determined_to_kill_net_neutrality/) (436 pts/70 cmt)
-- [Got fired because CEO thinks traditional Search is Dead](https://www.reddit.com/r/SEO/comments/1odiguy/got_fired_because_ceo_thinks_traditional_search/) (356 pts/173 cmt)
-  This happened for a B2C AI SAAS that we have been working with for the past year. We scaled them from \~5K visitors to \~50K visitors a month in their peak.  
-  
-But one fine day, the CEO joined the m
-- [12 SEO Lessons I Have Learned After Examining Countless Competitors!](https://www.reddit.com/r/SEO/comments/q9skcj/12_seo_lessons_i_have_learned_after_examining/) (343 pts/134 cmt)
-  1. Most links are utter garbage, so don't be intimidated by big numbers. When you start to break websites down, you'll find that most links are rubbish. So don't be intimidated by big link numbers in 
-- [The Quality of r/SEO is Abysmal](https://www.reddit.com/r/SEO/comments/eoiqrj/the_quality_of_rseo_is_abysmal/) (326 pts/116 cmt)
-  Heya,
-
-There's quite a few people thinking it - but the overall quality of this subreddit is a disaster.
-
-There are 119,000 members and most of the posts are getting around 20 upvotes at their absolut
-- [Here is my complete SEO checklist that I use to rank new websites](https://www.reddit.com/r/SEO/comments/rpvl7l/here_is_my_complete_seo_checklist_that_i_use_to/) (325 pts/112 cmt)
-  **SEO Basics** ✅
-
-- Set up GSC and Bing Webmaster Tools
-
-- Set up Google Analytics (GA)
-
-- Install and configure an SEO plugin (Wordpress)
-
-- Generate and submit a sitemap to GSC and Bing
-
-- Create a 
-- [Amazon Affiliate Website from $0 to $7,786/month in 11 months!](https://www.reddit.com/r/SEO/comments/ahvuq6/amazon_affiliate_website_from_0_to_7786month_in/) (309 pts/247 cmt)
-   
-
-Hey, so! I have been learning a lot from you guys! So, I thought I should share my experience of **how I went from scratch to creating 6 different Amazon Affiliate Websites that make anywhere from 
-- [Modern Backlinking Tips: Strategies That Work and Tips to Avoid Failure](https://www.reddit.com/r/SEO/comments/ueh1jh/modern_backlinking_tips_strategies_that_work_and/) (308 pts/54 cmt)
-   
-
-Hello everyone. I’ve done a couple of posts about links, highlighting my observations over the last year or so and they’ve been generally well-received. Here are some more. I received yet more ques
-- [Petition to turn this sub to self post only. Upvote if you agree, downvote if you disagree. Way too much blog spam in this subreddit in my opinion.](https://www.reddit.com/r/SEO/comments/2t046q/petition_to_turn_this_sub_to_self_post_only/) (307 pts/28 cmt)
-  edit: Dear mods.. The people have spoken.... VIVA LA REVOLUTION  
-edit edit: Gold? Really? Thank you kind stranger  
-edit edit edit: Okay maybe I didn't get gold
-
+- [FETCH_ERROR all channels](#) (0 pts/0 cmt)
 ## r/SaaS
 
 - [Vibe coded my first SaaS](https://www.reddit.com/r/SaaS/comments/1th7k71/vibe_coded_my_first_saas/) (3825 pts/423 cmt)
@@ -232,4 +170,54 @@ Reposted listings. Ghost jobs. Shady recruiters. And worst of all?
 “Validate before you
 ## r/Entrepreneur
 
-- [FETCH_ERROR all channels](#) (0 pts/0 cmt)
+- [Reselling essentials like toilet paper and water is not entrepreneurial, it is taking advantage of the needy. If this is you, please stop.](https://www.reddit.com/r/Entrepreneur/comments/fj4czk/reselling_essentials_like_toilet_paper_and_water/) (13144 pts/809 cmt)
+- [HEY! If anyone should care about NET NEUTRALITY it's this sub!](https://www.reddit.com/r/Entrepreneur/comments/7ekxi7/hey_if_anyone_should_care_about_net_neutrality/) (10243 pts/370 cmt)
+  Obviously consumers will be hugely disadvantaged by net neutrality going away. But for many small businesses it could mean massive restructuring, big cost increases and potentially shutting down altog
+- [The marketing genius of Lil Nas X](https://www.reddit.com/r/Entrepreneur/comments/eytom3/the_marketing_genius_of_lil_nas_x/) (5598 pts/462 cmt)
+  **TLDR -** Lil Nas X was a college dropout sleeping on his sister’s couch with a negative balance in his Wells Fargo account.  5 months later he'd broke Mariah Carey’s record for the most consecutive 
+- [3 months ago I posted the exact process on how I sold $150,000 selling T-shirt on Amazon. I will now explain the exact steps you can take to earn your first $1,000,000 selling on Amazon via the Shopify integration with ZERO inventory.](https://www.reddit.com/r/Entrepreneur/comments/5ob55t/3_months_ago_i_posted_the_exact_process_on_how_i/) (5573 pts/1421 cmt)
+  A lot of you may recognize me from the post I did a few months ago regarding selling t-shirts on Amazon [https://www.reddit.com/r/Entrepreneur/comments/56xvo1/how_we_made_150000_profit_slinging_tshirt
+- [This sub is dogshit and most of the people in it are wankers or sociopaths.](https://www.reddit.com/r/Entrepreneur/comments/nmgpiv/this_sub_is_dogshit_and_most_of_the_people_in_it/) (5211 pts/503 cmt)
+  [removed]
+- [I started my business with 25$,now I make 5$ a day as profit.](https://www.reddit.com/r/Entrepreneur/comments/zxbyob/i_started_my_business_with_25now_i_make_5_a_day/) (4936 pts/525 cmt)
+  Hello from Tanzania,East Africa.
+
+Sorry for my English,I have been I this sub for a while and it is very useful and inspiring.
+
+I survive my selling coffee in my area,it's just a very busy area with a
+- [Accidentally stumbled into my first 7-figure business by helping a friend going through divorce](https://www.reddit.com/r/Entrepreneur/comments/1l8eyyo/accidentally_stumbled_into_my_first_7figure/) (4100 pts/373 cmt)
+  
+So I fucked up my grad school plans in the best possible way.
+
+This was like 10 years ago. I was 25, living at home, trying to study for GMAT (graduate school entrance exam in the US) but getting zer
+- [So I'm done with all this #hustle lifestyle](https://www.reddit.com/r/Entrepreneur/comments/9p8g63/so_im_done_with_all_this_hustle_lifestyle/) (3910 pts/586 cmt)
+  &lt;rant&gt;
+
+I see the hastag #hustle #grinding and I start to laugh at the images that appear.
+
+Sexy girls, stupid motivation quotes, cool cars, wealthy lifestyles...
+
+What an amout of crap. Its all
+- [So, I found out my employees don’t want what I want.](https://www.reddit.com/r/Entrepreneur/comments/1lc5qlf/so_i_found_out_my_employees_dont_want_what_i_want/) (3838 pts/385 cmt)
+  More than 12 years ago I became brainwashed by Gary V, Grant Cardone, and Tia Lopez. Night after night, I’d pour a drink and sit in front of my computer, wishing I wasn’t trapped at my day job selling
+- [4 years ago I wrote a case study on reddit on my $4k per month local business. I've since built that company into a multi-million dollar company and the redditors that followed are now doing a combined $50 million dollars per year! Updated case study and AMA.](https://www.reddit.com/r/Entrepreneur/comments/5lfy6n/4_years_ago_i_wrote_a_case_study_on_reddit_on_my/) (3735 pts/809 cmt)
+  4 Years ago I wrote [this post](https://www.reddit.com/r/Entrepreneur/comments/sblc6/from_an_idea_to_replacing_my_fulltime_salary_in_4/) about me making $4k per month and then turned it into a [case s
+- [This subreddit is honestly shit.](https://www.reddit.com/r/Entrepreneur/comments/7wv79f/this_subreddit_is_honestly_shit/) (3732 pts/517 cmt)
+  30% of the posts consists of cancerous Shopify shops.                 
+30% of the posts consists of people trying to make money off us, one way or another, be it trough affiliate marketing or some ela
+- [For the Love of God, do you not see how much money there is to be made in the real world??](https://www.reddit.com/r/Entrepreneur/comments/1m8buma/for_the_love_of_god_do_you_not_see_how_much_money/) (3459 pts/961 cmt)
+  I run a farm and several related businesses, and was thinking about this as I was driving out to the field this morning to go to work.
+
+What do I see on my drive?  An absolute steady stream of farmers
+- [Someone told me this 5 years ago and it stuck in my mind since : “If you work for someone else, you are just a cost to them. And costs by nature are meant to be kept down. In 99% of the cases, salaries and wages never made anyone rich.”](https://www.reddit.com/r/Entrepreneur/comments/hac2iy/someone_told_me_this_5_years_ago_and_it_stuck_in/) (3454 pts/542 cmt)
+  Someone told me this 5 years ago and it stuck in my mind since : 
+
+“If you work for someone else, you are just a cost to them. And costs by nature are meant to be kept down. In 99% of the cases, salar
+- [I made $1,000,000 by selling a book explaining how to become a millionaire](https://www.reddit.com/r/Entrepreneur/comments/5m0ra3/i_made_1000000_by_selling_a_book_explaining_how/) (3375 pts/489 cmt)
+  Step 1) Sell people the idea of being successful. If you can convince people they are moving in a positive direction by reading your material then you have already won over your audience, even if they
+- [I scraped 109K comments to find the best side hustles](https://www.reddit.com/r/Entrepreneur/comments/1lweb3t/i_scraped_109k_comments_to_find_the_best_side/) (3283 pts/260 cmt)
+  Got ripped off by too many courses so took matters into my own hands
+
+I scraped 112K total comments from Facebook Groups, Reddit, YouTube, TikTok, and X on discussions related to side hustles.
+
+Used G
