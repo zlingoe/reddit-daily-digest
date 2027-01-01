@@ -1,8 +1,70 @@
-# Reddit Daily 2026-12-31
+# Reddit Daily 2027-01-01
 
 ## r/SEO
 
-- [FETCH_ERROR all channels](#) (0 pts/0 cmt)
+- [What is your biggest question about backlinking?](https://www.reddit.com/r/SEO/comments/pemso8/what_is_your_biggest_question_about_backlinking/) (1220 pts/757 cmt)
+  Backlinking is my specialty. I would love to help answer some of your questions about getting backlinks. Plus, this also helps me see what people are struggling with. I want to create content that hel
+- [An Open Letter to the Google Executives Who Killed My Business](https://www.reddit.com/r/SEO/comments/1lor3jc/an_open_letter_to_the_google_executives_who/) (900 pts/311 cmt)
+  Let's talk about the disconnect between Google's PR and its reality.
+
+**Google's PR:** Flying me to the Creator Summit, giving me a hug, and making me feel like a valued partner.
+
+**Google's Reality:*
+- [SEO people who don't use a SE](https://www.reddit.com/r/SEO/comments/14lbm9i/seo_people_who_dont_use_a_se/) (678 pts/26 cmt)
+  I am amazed by the number on posts on r/SEO where the OP doesn't even use google to answer their own quesitons first.   
+
+
+Just saying you'll get much better answers and insights if you do your own re
+- [SEO basically died yesterday](https://www.reddit.com/r/SEO/comments/1tirmld/seo_basically_died_yesterday/) (625 pts/212 cmt)
+  [removed]
+- [SEO is easy. The EXACT process we use to scale our clients' SEO from 0 to 200k monthly traffic and beyond](https://www.reddit.com/r/SEO/comments/hqgden/seo_is_easy_the_exact_process_we_use_to_scale_our/) (569 pts/196 cmt)
+  Hey guys!
+
+There's a TON of content out there on SEO - guides, articles, courses, videos, scams, people yelling about it on online forums, etc etc..
+
+Most of it, however, is super impractical. If you 
+- [Link Building in 2023: Strategies That Have Worked Over The Last 6 Months](https://www.reddit.com/r/SEO/comments/12ihay2/link_building_in_2023_strategies_that_have_worked/) (500 pts/151 cmt)
+  I’ve spoken here a few times about the various tips and tricks you can use when actively building links for your business. Each post has garnered a myriad of positive questions, but a lot of them have
+- [I took a 10 hour SEO course. Here are my notes.](https://www.reddit.com/r/SEO/comments/kcjlcd/i_took_a_10_hour_seo_course_here_are_my_notes/) (468 pts/123 cmt)
+  These are my notes from a 10 hour SEO course I took. Hoping to add value to the community. If you learn something drop me an upvote! If you can add value please do in the comments! If you see somethin
+- [The USA is determined to kill net neutrality, which will undoubtedly effect our industry negatively, US-based or not.](https://www.reddit.com/r/SEO/comments/7eq55t/the_usa_is_determined_to_kill_net_neutrality/) (436 pts/70 cmt)
+- [Got fired because CEO thinks traditional Search is Dead](https://www.reddit.com/r/SEO/comments/1odiguy/got_fired_because_ceo_thinks_traditional_search/) (356 pts/173 cmt)
+  This happened for a B2C AI SAAS that we have been working with for the past year. We scaled them from \~5K visitors to \~50K visitors a month in their peak.  
+  
+But one fine day, the CEO joined the m
+- [12 SEO Lessons I Have Learned After Examining Countless Competitors!](https://www.reddit.com/r/SEO/comments/q9skcj/12_seo_lessons_i_have_learned_after_examining/) (343 pts/134 cmt)
+  1. Most links are utter garbage, so don't be intimidated by big numbers. When you start to break websites down, you'll find that most links are rubbish. So don't be intimidated by big link numbers in 
+- [The Quality of r/SEO is Abysmal](https://www.reddit.com/r/SEO/comments/eoiqrj/the_quality_of_rseo_is_abysmal/) (326 pts/116 cmt)
+  Heya,
+
+There's quite a few people thinking it - but the overall quality of this subreddit is a disaster.
+
+There are 119,000 members and most of the posts are getting around 20 upvotes at their absolut
+- [Here is my complete SEO checklist that I use to rank new websites](https://www.reddit.com/r/SEO/comments/rpvl7l/here_is_my_complete_seo_checklist_that_i_use_to/) (325 pts/112 cmt)
+  **SEO Basics** ✅
+
+- Set up GSC and Bing Webmaster Tools
+
+- Set up Google Analytics (GA)
+
+- Install and configure an SEO plugin (Wordpress)
+
+- Generate and submit a sitemap to GSC and Bing
+
+- Create a 
+- [Amazon Affiliate Website from $0 to $7,786/month in 11 months!](https://www.reddit.com/r/SEO/comments/ahvuq6/amazon_affiliate_website_from_0_to_7786month_in/) (309 pts/247 cmt)
+   
+
+Hey, so! I have been learning a lot from you guys! So, I thought I should share my experience of **how I went from scratch to creating 6 different Amazon Affiliate Websites that make anywhere from 
+- [Modern Backlinking Tips: Strategies That Work and Tips to Avoid Failure](https://www.reddit.com/r/SEO/comments/ueh1jh/modern_backlinking_tips_strategies_that_work_and/) (308 pts/54 cmt)
+   
+
+Hello everyone. I’ve done a couple of posts about links, highlighting my observations over the last year or so and they’ve been generally well-received. Here are some more. I received yet more ques
+- [Petition to turn this sub to self post only. Upvote if you agree, downvote if you disagree. Way too much blog spam in this subreddit in my opinion.](https://www.reddit.com/r/SEO/comments/2t046q/petition_to_turn_this_sub_to_self_post_only/) (307 pts/28 cmt)
+  edit: Dear mods.. The people have spoken.... VIVA LA REVOLUTION  
+edit edit: Gold? Really? Thank you kind stranger  
+edit edit edit: Okay maybe I didn't get gold
+
 ## r/SaaS
 
 - [Vibe coded my first SaaS](https://www.reddit.com/r/SaaS/comments/1th7k71/vibe_coded_my_first_saas/) (3825 pts/423 cmt)
@@ -53,47 +115,7 @@ It quickly reached 1k free users within a month, and the usage was through
 It helps people discover web and mobile apps from across the internet by showing them one app at a 
 ## r/SideProject
 
-- [I wrote a 680-page Interactive Book on Computer Science Algorithms](https://www.reddit.com/r/SideProject/comments/1liga56/i_wrote_a_680page_interactive_book_on_computer/) (4345 pts/673 cmt)
-  Hi everyone! 
-As an educator, I'm always looking for ways to make learning more engaging and hands-on. A few months ago, I started experimenting with this idea of making comprehensive books that featu
-- [just made my first SaaS! 🎉](https://www.reddit.com/r/SideProject/comments/1nf70yu/just_made_my_first_saas/) (4123 pts/155 cmt)
-- [Jelly Slider](https://www.reddit.com/r/SideProject/comments/1orfgot/jelly_slider/) (3285 pts/112 cmt)
-- [I made an app where you collect every cat you meet as stickers in your own cat-a-log](https://www.reddit.com/r/SideProject/comments/1ntm0tk/i_made_an_app_where_you_collect_every_cat_you/) (3038 pts/226 cmt)
-  I’m a big cat lover (despite being terribly allergic), and back during the pandemic I spent way too much time on Animal Crossing. My completionist self was obsessed with filling out the fossils, fish,
-- [No shortcuts. Only hard work.](https://www.reddit.com/r/SideProject/comments/1mwkmup/no_shortcuts_only_hard_work/) (2789 pts/286 cmt)
-  Coding on the train, surrounded by strangers, racing against the clock to ship this next feature. Nothing like the thrill of remote work and public productivity.  
-Sometimes you just have to open your
-- [Training a custom neural network to erase the cage from fight footage – still rough, but promising](https://www.reddit.com/r/SideProject/comments/1rluzt2/training_a_custom_neural_network_to_erase_the/) (2728 pts/149 cmt)
-  Hey everyone,
-
-I’ve been working on a little side project where I trained a custom U-Net architecture to remove the MMA fence from fight footage. The idea is just for fun and curiosity, I wanted to se
-- [My silly "secret chat" app got its first paying user. I emailed him. It turns out he's using it in a way I never, ever imagined.](https://www.reddit.com/r/SideProject/comments/1mium40/my_silly_secret_chat_app_got_its_first_paying/) (2644 pts/220 cmt)
-  Hey Reddit,
-
-So I have this little iOS app called MojiCode. It's a pretty simple side project of mine: you type in text, and it spits out a string of emojis. The idea was for friends to send goofy, co
-- [Someone just took a 1bn lifetime plan of my AI SAAS app.](https://www.reddit.com/r/SideProject/comments/1o3zs4w/someone_just_took_a_1bn_lifetime_plan_of_my_ai/) (2509 pts/153 cmt)
-  Just launched my AI chatbot SAAS. Someone just bought a lifetime subscription for 1 billion USD. Just thought I would share this with the community.
-- [Easy to say](https://www.reddit.com/r/SideProject/comments/1o7wieq/easy_to_say/) (2488 pts/96 cmt)
-- [Smoking neighbors hate this little trick.](https://www.reddit.com/r/SideProject/comments/1ojv6x4/smoking_neighbors_hate_this_little_trick/) (2415 pts/335 cmt)
-  My neighbor is smoking on the balcony, and smoke goes to my home with little kids. I talked with him several times, didn't help. It's his territory, so not much I can do, besides closing the doors. Bu
-- [I built a wallpaper that shifts perspective when you move your head  looking for feedback](https://www.reddit.com/r/SideProject/comments/1rs969i/i_built_a_wallpaper_that_shifts_perspective_when/) (2395 pts/217 cmt)
-  I’ve been experimenting with a desktop wallpaper that reacts to your position using the webcam.  
-When you move left/right, the background shifts perspective so it feels like you're looking through a 
-- [I waited 15 years to build this app. Apple finally made it possible in iOS 18.2](https://www.reddit.com/r/SideProject/comments/1kgsvt3/i_waited_15_years_to_build_this_app_apple_finally/) (2385 pts/533 cmt)
-  In 2009, I was a solo iOS dev who wanted a simple feature: to see my friends’ Facebook photos when they called. That turned into MyPhone+, which went viral and completely changed my life.
-
-By 2012, it
-- [I made tinder but it’s only pictures of my wife and I can only swipe right](https://www.reddit.com/r/SideProject/comments/1m7nvx5/i_made_tinder_but_its_only_pictures_of_my_wife/) (2325 pts/109 cmt)
-- [I got tired of fake BS, so I built a livestream map where you can show the world what's actually happening on the ground](https://www.reddit.com/r/SideProject/comments/1osr7qk/i_got_tired_of_fake_bs_so_i_built_a_livestream/) (2299 pts/212 cmt)
-  [https://hereabout.app/](https://hereabout.app/)
-
-You can share your story exactly where it happens.
-
-Camera only - no uploading from camera roll. No editing. No fake AI BS. 
-
-Just real people & real 
-- [I build a visual Wikipedia Browser because I got sick of tabs](https://www.reddit.com/r/SideProject/comments/1opdxrm/i_build_a_visual_wikipedia_browser_because_i_got/) (2297 pts/250 cmt)
-  Hi everyone, after two months of work I've put [https://www.wikiboard.org](https://www.wikiboard.org) (visual rabbithole/research browser for Wikipedia) online for testing. This has been a passion pro
+- [FETCH_ERROR all channels](#) (0 pts/0 cmt)
 ## r/indiehackers
 
 - [I Copied a $100M company, found their biggest weakness, and now make $11k/month](https://www.reddit.com/r/indiehackers/comments/1mmc3dd/i_copied_a_100m_company_found_their_biggest/) (682 pts/124 cmt)
